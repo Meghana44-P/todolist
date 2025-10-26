@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+}
+
+#task-input {
+    background: #fff;
+    color: #333;
+}
+
+#task-datetime {
+    background: #fff;
+    color: #333;
+}
+
+#add-btn {
+    background: #4ade80;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+#add-btn:hover {
+    background: #22c55e;
+}
+
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+.task-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-time {
+    font-size: 0.8rem;
+    color: #d1d5db;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+button.edit,
+button.delete,
+button.complete {
+    background: #fff;
+    color: #333;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+button.edit:hover {
+    background: #60a5fa;
+    color: white;
+}
+
+button.delete:hover {
+    background: #ef4444;
+    color: white;
+}
+
+button.complete:hover {
+    background: #22c55e;
+    color: white;
+}
